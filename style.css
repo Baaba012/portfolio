@@ -1,0 +1,323 @@
+
+* {
+    margin: 0;   
+}
+
+#p-home, #p-resume, #p-web-sample {
+    background-color:#F2F7F8
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 50px;
+    padding-left: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    list-style: none;
+}
+
+.nav-link:hover {
+    background-color: rgba(13, 22, 17, 0.5);
+    color: white;
+    
+}
+
+.nav-link {
+    border: 1px solid black;
+    padding: 15px 40px;
+    background-color: white;
+    text-decoration: none;
+    color: black;
+}
+
+.active-link {
+    background-color: rgb(13, 22, 17);
+    color: white;
+}
+
+.logo {
+    background-color: rgb(15, 15, 15);
+    color: yellow;
+    padding: 5px 10px;
+    border-radius: 10%;
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.profile {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 100px;
+    padding: 0 100px; 
+}
+
+#welcome-info {
+    font-size: 4rem;
+}
+
+#name {
+    font-size: 2.5rem;
+}
+
+#summary {
+    font-size: 1.2rem;
+    padding-right: 50px;
+}
+
+#profile-photo {
+    width: 600px;
+    height: 400px;
+}
+
+.experience{
+    padding-left: 100px;
+    padding-right: 50px;
+    background-color: #fff;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+#name-address-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+#name-address-container h1 {
+    font-size: 3rem;
+    background-color:#F2F7F8
+}
+
+#name-address-container p {
+    font-size: 1.2rem;
+}
+
+.portfolio {
+    background-color: #fff;
+    padding: 50px 0;
+    
+}
+
+#portfolio-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 50px;
+}
+
+#portfolio-header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+#portfolio-header p {
+    font-size: 1.2rem;
+    
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.portfolio-item {
+    background-color: #F2F7F8;
+    border-radius: 5px;
+    padding-top: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+    /* height: 250px; */
+}
+
+.portfolio-item:hover {
+    background-color: black;
+    color: white;
+}
+
+.portfolio-image {
+    width: 100%;
+    height: 250px;
+    margin-bottom: 20px;
+}
+
+.portfolio-item h2 {
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.portfolio-name h2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    margin-top: 100px;
+    margin-bottom: 100px;
+
+}
+
+.underline {
+    width: 480px;
+    height: 3px;
+    background-color: grey;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.underline-education {
+    width: 510px;
+    height: 3px;
+    background-color: grey;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.underline-skills {
+    width: 190px;
+    height: 3px;
+    background-color: grey;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.heading-container {
+    margin-bottom: 100px;
+}
+
+.heading-title {
+    font-size: 2rem;
+
+}
+
+.experience-card {
+    padding-left: 100px;
+    border-left: 2px solid grey;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-left: 100px;
+}
+
+.skill-card {
+    padding-left: 100px;
+    border-left: 2px solid grey;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-left: 100px;
+}
+
+.experience-duration {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.school-duration {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.position-card {
+    margin-bottom: 10px;
+}
+
+.education {
+    padding-left: 100px;
+    padding-right: 50px;
+    background-color:#F2F7F8 ;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.list-card {
+    margin-bottom: 20px;
+}
+
+.skill {
+    padding-left: 100px;
+    padding-right: 50px;
+    background-color:#fff ;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+h2, p {
+    padding-bottom: 10px;
+}
+
+.certificate {
+    padding-bottom: 10px;
+}
+
+.portfolio {
+    padding-left: 100px;
+    padding-right: 50px;
+    background-color: #fff;
+    padding-top: 100px;
+}
+
+.summary {
+    margin-top: 50px;
+}
+
+.project-card {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+}
+
+.project-page {
+    background-color: #F2F7F8;
+    color: #243338;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    padding: 32px 16px;
+}
+
+.project-page main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: clamp(16px, 4vw, 32px);
+    background-color: #fff;
+    border: 1px solid #d9e3e6;
+    border-radius: 8px;
+}
+
+.project-page h1 {
+    margin-bottom: 12px;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    line-height: 1.25;
+}
+
+.project-page h2 {
+    margin-top: 12px;
+    padding-bottom: 4px;
+    font-size: 1.125rem;
+}
+
+.project-page ul {
+    padding-left: 24px;
+}
+
+.project-page img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-top: 24px;
+    border-radius: 6px;
+}
